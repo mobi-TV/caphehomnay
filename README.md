@@ -216,7 +216,7 @@ Thông tin giá và dữ liệu trên phiên bản trình diễn có thể khôn
 
 Các nội dung phân tích và công cụ tính toán chỉ mang tính tham khảo, không phải khuyến nghị mua, bán hoặc giữ hàng.
 
----
+--
 
 ## Bản quyền
 
